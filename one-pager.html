@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amrit Anand</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  @page { size: A4; margin: 0; }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    color: #1a1a1a;
+    background: #e4e4e4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto;
+    padding: 28px 40px 22px 40px;
+    background: #fff;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    overflow: hidden;
+  }
+
+  /* ===== HEADER ===== */
+  .header {
+    margin-bottom: 14px;
+  }
+  .header h1 {
+    font-size: 28pt;
+    font-weight: 800;
+    color: #0a0a0a;
+    letter-spacing: -1px;
+    line-height: 1.1;
+  }
+  .header .role {
+    font-size: 11.5pt;
+    font-weight: 500;
+    color: #666;
+    margin-top: 4px;
+  }
+
+  /* ===== SUMMARY ===== */
+  .summary {
+    font-size: 11pt;
+    line-height: 1.65;
+    color: #333;
+    margin-bottom: 16px;
+    max-width: 95%;
+  }
+
+  /* ===== SECTION ===== */
+  .sec {
+    margin-bottom: 14px;
+  }
+  .sec-title {
+    font-size: 10.5pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #0a0a0a;
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    border-bottom: 1.5px solid #e0e0e0;
+  }
+
+  /* ===== SKILLS AS PILLS ===== */
+  .skill-group {
+    margin-bottom: 8px;
+  }
+  .skill-group-label {
+    font-size: 9pt;
+    font-weight: 700;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 8px;
+  }
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .pill {
+    font-size: 9pt;
+    font-weight: 500;
+    color: #2a2a2a;
+    background: #f5f5f5;
+    border: 1px solid #e0e0e0;
+    border-radius: 14px;
+    padding: 3px 11px;
+    white-space: nowrap;
+  }
+
+  /* ===== IMPACT BULLETS ===== */
+  .impact-list {
+    list-style: none;
+    padding: 0;
+  }
+  .impact-list li {
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #222;
+    margin-bottom: 5px;
+    padding-left: 16px;
+    position: relative;
+  }
+  .impact-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 6px;
+    height: 6px;
+    background: #333;
+    border-radius: 50%;
+  }
+  .impact-list li strong {
+    font-weight: 700;
+  }
+
+  /* ===== TWO COLUMN ===== */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 28px;
+  }
+  .col-title {
+    font-size: 10.5pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #0a0a0a;
+    margin-bottom: 6px;
+    padding-bottom: 4px;
+    border-bottom: 1.5px solid #e0e0e0;
+  }
+  .mini-list {
+    list-style: none;
+    padding: 0;
+  }
+  .mini-list li {
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #333;
+    margin-bottom: 4px;
+    padding-left: 14px;
+    position: relative;
+  }
+  .mini-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 5px;
+    height: 5px;
+    background: #999;
+    border-radius: 50%;
+  }
+
+  /* ===== BOTTOM ===== */
+  .bottom {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1.5px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .bottom-label {
+    font-size: 9pt;
+    font-weight: 700;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 5px;
+  }
+  .product-list {
+    font-size: 10pt;
+    font-weight: 600;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  @media print {
+    body { background: #fff; }
+    .page { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <h1>Amrit Anand</h1>
+    <div class="role">Software Development Engineer &nbsp;&middot;&nbsp; Fynd &nbsp;&middot;&nbsp; Cortex Team &nbsp;&middot;&nbsp; 5 Years Experience</div>
+  </div>
+
+  <div class="summary">
+    Full stack engineer with 5 years of experience building scalable products across startups and product companies. Currently at Fynd, working on frontend architecture and backend integrations for the Cortex platform. I have adopted AI-native development early - using Claude Code, agentic workflows, and spec-driven processes as core parts of how I build software. Comfortable working across teams and product boundaries. Curious about product thinking, user funnels, and how data drives better decisions.
+  </div>
+
+  <!-- SKILLS -->
+  <div class="sec">
+    <div class="sec-title">Skills</div>
+    <div class="skill-group">
+      <div class="pills">
+        <span class="pill">React</span>
+        <span class="pill">Next.js</span>
+        <span class="pill">TypeScript</span>
+        <span class="pill">JavaScript</span>
+        <span class="pill">Tailwind CSS</span>
+        <span class="pill">Redux</span>
+        <span class="pill">React Query</span>
+        <span class="pill">Node.js</span>
+        <span class="pill">NestJS</span>
+        <span class="pill">REST APIs</span>
+        <span class="pill">FastAPI</span>
+        <span class="pill">MongoDB</span>
+        <span class="pill">SQL</span>
+        <span class="pill">Docker</span>
+        <span class="pill">Kubernetes</span>
+        <span class="pill">CI/CD</span>
+        <span class="pill">Git</span>
+        <span class="pill">Scalable UI Architecture</span>
+        <span class="pill">Design Systems</span>
+        <span class="pill">Performance Optimization</span>
+        <span class="pill">System Design</span>
+        <span class="pill">Code Reviews</span>
+        <span class="pill">Unit Testing</span>
+        <span class="pill">Sentry</span>
+        <span class="pill">MS Clarity</span>
+      </div>
+    </div>
+    <div class="skill-group" style="margin-bottom: 0; margin-top: 12px;">
+      <div class="skill-group-label">AI-Native Development</div>
+      <div class="pills">
+        <span class="pill">Claude Code</span>
+        <span class="pill">Cursor</span>
+        <span class="pill">Prompt Engineering</span>
+        <span class="pill">Spec-Driven Development</span>
+        <span class="pill">Agentic Workflows</span>
+        <span class="pill">AI Automation</span>
+        <span class="pill">AI Code Review</span>
+        <span class="pill">GPT Workflows</span>
+        <span class="pill">MCP Servers</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- IMPACT -->
+  <div class="sec">
+    <div class="sec-title">Impact</div>
+    <ul class="impact-list">
+      <li><strong>Cortex & Impetus Command Center:</strong> Designed and built core modules end-to-end. Made architectural decisions on frontend structure, set up reusable component systems, and owned backend API integrations across multiple services.</li>
+      <li><strong>GENDS Design System:</strong> Led design system rollout across 3 products (Cortex, Procuro, Granary). Drove technical decisions on component architecture, reduced UI inconsistencies, and aligned cross-team workflows.</li>
+      <li><strong>AI-Native Workflows:</strong> Pioneered spec-driven development with Claude Code across the team. Write detailed specifications, generate and review AI-produced code, automate repetitive tasks. Reduced feature development cycles significantly.</li>
+      <li><strong>User Analytics (Growth Area):</strong> Actively learning user tracking, retention analysis (D1/D7/D30), and funnel mapping. Keen to apply these skills to drive evidence-based product decisions and improve user experience.</li>
+      <li><strong>Mentorship & Code Quality:</strong> Conduct regular code reviews, unblock junior engineers on debugging and architecture decisions. Established coding patterns that improved consistency across the codebase.</li>
+      <li><strong>Production Reliability:</strong> Set up error monitoring with Sentry and user session tracking with MS Clarity. Improved debugging speed and proactive issue detection in production.</li>
+    </ul>
+  </div>
+
+  <!-- TWO COLUMNS -->
+  <div class="two-col">
+    <div>
+      <div class="col-title">Previous Work</div>
+      <ul class="mini-list">
+        <li>SmartTask - task management platform</li>
+        <li>PesoHQ - CRM and workflow automation</li>
+        <li>Recordbook - Chrome extension and auth</li>
+        <li>SkillCounty.com, Edrail.com, Curv.money</li>
+      </ul>
+    </div>
+    <div>
+      <div class="col-title">Building Toward</div>
+      <ul class="mini-list">
+        <li>React Server Components and streaming SSR</li>
+        <li>Scaling AI-native workflows across the team</li>
+        <li>Core Web Vitals and performance culture</li>
+        <li>System design and technical leadership</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="bottom" style="display: block;">
+    <div style="margin-bottom: 0;">
+      <div class="bottom-label">Strengths</div>
+      <div class="pills">
+        <span class="pill">Ownership</span>
+        <span class="pill">Product Thinking</span>
+        <span class="pill">Full-Stack</span>
+        <span class="pill">AI-Native</span>
+        <span class="pill">Data-Driven</span>
+        <span class="pill">Fast Shipper</span>
+        <span class="pill">Cross-Team Collaboration</span>
+        <span class="pill">Mentoring</span>
+        <span class="pill">Team Multiplier</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

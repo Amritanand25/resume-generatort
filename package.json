@@ -1,0 +1,14 @@
+{
+  "name": "resume-generator",
+  "version": "1.0.0",
+  "description": "Generate and preview PDF resume and one-pager from HTML templates",
+  "scripts": {
+    "start": "node server.js",
+    "generate": "node generate.js",
+    "generate:sh": "bash generate.sh"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "puppeteer": "^24.0.0"
+  }
+}

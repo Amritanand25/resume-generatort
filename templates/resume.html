@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amrit Anand - Resume</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  @page { size: A4; margin: 0; }
+
+  body {
+    font-family: Calibri, 'Segoe UI', Arial, sans-serif;
+    color: #1a1a1a;
+    background: #ddd;
+    font-size: 10.5pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto;
+    padding: 16px 28px 14px 28px;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+  }
+
+  /* HEADER */
+  .name {
+    font-size: 18pt;
+    font-weight: 700;
+    color: #111;
+    text-align: center;
+    letter-spacing: -0.3px;
+  }
+  .contact {
+    text-align: center;
+    font-size: 9pt;
+    color: #444;
+    margin-top: 2px;
+    margin-bottom: 5px;
+  }
+  .contact a {
+    color: #1a5fb4;
+    text-decoration: none;
+  }
+  .contact .sep {
+    color: #aaa;
+    margin: 0 4px;
+  }
+
+  /* SECTION */
+  .section {
+    margin-bottom: 7px;
+  }
+  .section-title {
+    font-size: 11pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #111;
+    border-bottom: 1.5px solid #333;
+    padding-bottom: 2px;
+    margin-bottom: 5px;
+    letter-spacing: 0.5px;
+  }
+
+  /* SUMMARY */
+  .summary-text {
+    font-size: 10pt;
+    line-height: 1.45;
+    color: #222;
+  }
+
+  /* SKILLS */
+  .skill-line {
+    font-size: 9.5pt;
+    line-height: 1.45;
+    margin-bottom: 1px;
+    color: #222;
+  }
+  .skill-line strong {
+    font-weight: 700;
+    color: #111;
+  }
+
+  /* EXPERIENCE */
+  .exp-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .exp-company {
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #111;
+  }
+  .exp-right {
+    font-size: 9.5pt;
+    color: #444;
+    text-align: right;
+  }
+  .exp-role-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 3px;
+  }
+  .exp-role {
+    font-size: 10pt;
+    font-style: italic;
+    color: #333;
+  }
+  .exp-date {
+    font-size: 9.5pt;
+    color: #555;
+  }
+  .exp-entry {
+    margin-bottom: 6px;
+  }
+
+  /* BULLETS */
+  ul.bullets {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  ul.bullets li {
+    font-size: 9.5pt;
+    line-height: 1.45;
+    color: #222;
+    margin-bottom: 1px;
+    padding-left: 16px;
+    position: relative;
+  }
+  ul.bullets li::before {
+    content: '\2022';
+    position: absolute;
+    left: 4px;
+    color: #333;
+  }
+  ul.bullets li strong {
+    font-weight: 700;
+  }
+
+  /* EDUCATION */
+  .edu-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .edu-school {
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #111;
+  }
+  .edu-right {
+    font-size: 9.5pt;
+    color: #444;
+  }
+  .edu-degree-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .edu-degree {
+    font-size: 10pt;
+    font-style: italic;
+    color: #333;
+  }
+
+  @media print {
+    body { background: #fff; }
+    .page { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="name">Amrit Anand</div>
+  <div class="contact">
+    <a href="mailto:amritanand.jnv25@gmail.com">amritanand.jnv25@gmail.com</a>
+    <span class="sep">|</span> 7903047672
+    <span class="sep">|</span> <a href="https://www.linkedin.com/in/amrit-anand-496298169/">LinkedIn</a>
+    <span class="sep">|</span> <a href="https://github.com/Amritanand25">GitHub</a>
+  </div>
+
+  <!-- SUMMARY -->
+  <div class="section">
+    <div class="section-title">Summary</div>
+    <div class="summary-text">
+      Frontend-heavy Full Stack Engineer with 5 years of experience building scalable web applications across startups and product companies. Specialized in React, TypeScript, and Node.js with expertise in frontend architecture, design systems, and performance optimization. Early adopter of AI-native development using Claude Code, Cursor, and agentic workflows. Proven track record of owning modules end-to-end, mentoring engineers, and delivering measurable impact.
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Skills</div>
+    <div class="skill-line"><strong>Frontend:</strong> React | Next.js | TypeScript | JavaScript | Redux | React Query | Tailwind CSS | Design Systems | Performance Optimization</div>
+    <div class="skill-line"><strong>Backend & Infra:</strong> Node.js | NestJS | FastAPI | REST APIs | MongoDB | SQL | Docker | Kubernetes | Git | CI/CD</div>
+    <div class="skill-line"><strong>Tools:</strong> Sentry | Microsoft Clarity | System Design | Authentication & Authorization</div>
+    <div class="skill-line"><strong>AI-Native Dev:</strong> Claude Code | Cursor | Prompt Engineering | Spec-Driven Development | Agentic Workflows | MCP</div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Experience</div>
+
+    <!-- Fynd -->
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-company">Fynd (Shopsense Retail Technologies)</span>
+        <span class="exp-right">Mumbai, Maharashtra</span>
+      </div>
+      <div class="exp-role-line">
+        <span class="exp-role">Software Development Engineer, Cortex Team</span>
+        <span class="exp-date">Sep 2024 - Present</span>
+      </div>
+      <ul class="bullets">
+        <li>Architected and built core modules for <strong>Cortex</strong> and <strong>Impetus Command Center</strong> end-to-end, implementing <strong>virtualization</strong>, scalable component architecture, and system design patterns that improved user engagement on key features by <strong>30-35% within a month</strong>.</li>
+        <li>Led <strong>GENDS design system</strong> integration across 3 products (Cortex, Procuro, Granary) with <strong>Vite build optimization</strong>, lazy loading, code splitting, and tree shaking - reducing bundle size, improving load times, and standardizing component architecture across teams.</li>
+        <li>Pioneered <strong>AI-native development</strong> using Claude Code, Cursor, and spec-driven processes with <strong>custom agents</strong> (browser-agent, graphfy) and <strong>subagent orchestration</strong> via skills-based workflows, reducing month-long tasks to <strong>~1 week</strong> and optimizing Claude token usage across the team.</li>
+        <li>Established production monitoring with <strong>Sentry</strong> and <strong>Microsoft Clarity</strong>, reducing debug time by <strong>~50%</strong>; mentored junior engineers through code reviews and architecture discussions, improving team velocity and codebase consistency.</li>
+      </ul>
+    </div>
+
+    <!-- RekordBook -->
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-company">RekordBook (YC W22)</span>
+        <span class="exp-right">Bangalore, Karnataka</span>
+      </div>
+      <div class="exp-role-line">
+        <span class="exp-role">Software Development Engineer</span>
+        <span class="exp-date">May 2023 - Sep 2024</span>
+      </div>
+      <ul class="bullets">
+        <li>Developed <strong>PesoX</strong> Chrome extension for LinkedIn/Gmail data extraction using <strong>Chrome APIs, content scripts, and background workers</strong>, improving data processing speed by <strong>30%</strong>; built <strong>Puppeteer-based scraper</strong> increasing extraction efficiency by <strong>40%</strong>.</li>
+        <li>Led <strong>PesoHQ</strong> CRM development for automating multi-channel communication (WhatsApp, email, Facebook), reducing manual work by <strong>50%</strong>; implemented <strong>OAuth-based authentication</strong> and real-time notification system.</li>
+        <li>Built and maintained <strong>Recordbook</strong> platform features including authentication flows, user dashboards, and Chrome extension integrations for seamless data capture across web applications.</li>
+      </ul>
+    </div>
+
+    <!-- SmartTask -->
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-company">SmartTask</span>
+        <span class="exp-right">Ahmedabad, Gujarat</span>
+      </div>
+      <div class="exp-role-line">
+        <span class="exp-role">Software Developer</span>
+        <span class="exp-date">Aug 2022 - Apr 2023</span>
+      </div>
+      <ul class="bullets">
+        <li>Built <strong>authentication systems</strong> and dynamic landing pages, reducing login errors by <strong>40%</strong>; developed a <strong>Notion-like editor</strong> for task management, increasing team collaboration by <strong>30%</strong> and user engagement by <strong>25%</strong>.</li>
+      </ul>
+    </div>
+
+    <!-- s759labs -->
+    <div class="exp-entry" style="margin-bottom: 0;">
+      <div class="exp-top">
+        <span class="exp-company">s759labs</span>
+        <span class="exp-right">Pune, Maharashtra</span>
+      </div>
+      <div class="exp-role-line">
+        <span class="exp-role">Software Engineer, Frontend</span>
+        <span class="exp-date">Aug 2021 - Aug 2022</span>
+      </div>
+      <ul class="bullets">
+        <li>Developed <strong>school management system</strong>, increasing student and faculty engagement by <strong>20%</strong>; built internal admin panel, boosting operational efficiency by <strong>25%</strong>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="edu-top">
+      <span class="edu-school">University Institute of Technology (UIT), The University of Burdwan</span>
+      <span class="edu-right">West Bengal</span>
+    </div>
+    <div class="edu-degree-line">
+      <span class="edu-degree">Bachelor of Engineering in Information Technology</span>
+      <span class="exp-date">July 2017 - June 2021</span>
+    </div>
+  </div>
+
+  <!-- CO-CURRICULAR -->
+  <div class="section" style="margin-bottom: 0;">
+    <div class="section-title">Achievements</div>
+    <ul class="bullets">
+      <li>Ranked <strong>3000 globally</strong> on <strong>CodeVita 2021</strong> (1.2L participants) | <strong>3 stars CodeChef</strong> | <strong>5 stars HackerRank</strong> | <strong>Hacktoberfest 2020</strong> open-source contributor.</li>
+    </ul>
+  </div>
+
+</div>
+</body>
+</html>
